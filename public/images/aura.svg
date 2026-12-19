@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="-508 -508 1016 1016" stroke="#efb44f" fill="none" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+ <defs>
+  <g id="leaf">
+   <path d="M0-381C-40-395-71-421-25-460Q-5-478 0-492Q5-478 25-460C71-421 40-395 0-381Z"/>
+   <path d="M0-387C-36-398-59-422-21-455Q-8-466 0-481Q8-466 21-455C59-422 36-398 0-387Z"/>
+   <path d="M0-404Q-22-432 0-464Q22-432 0-404ZM0-427V-451M0-397C-2-404-36-404-33-431Q-15-432-9-416M0-397C2-404 36-404 33-431Q15-432 9-416"/>
+   <path d="M-27-436q3-9 10-11l3 10m41 0q-3-9-10-11l-3 10M-9-403Q-28-415-25-424M9-403Q28-415 25-424"/>
+   <circle cy="-496" r="2" fill="#efb44f"/><circle cy="-422" r="2.5"/>
+  </g>
+  <g id="arch">
+   <path d="M0-344Q-18-340-32-345C-39-354-47-380 0-409C47-380 39-354 32-345Q18-340 0-344Z"/>
+   <path d="M0-346C-53-353-25-382 0-403C25-382 53-353 0-346ZM0-362C-23-368-7-386 0-395C7-386 23-368 0-362Z"/>
+   <circle cy="-354" r="3.5"/><circle cy="-377" r="2"/>
+   <path d="M0-416Q-30-448 0-474Q30-448 0-416ZM0-425Q-19-447 0-466Q19-447 0-425Z"/>
+   <path d="M0-432l3-13-3-12-3 12Z" fill="#efb44f"/>
+   <circle cy="-481" r="2.5"/>
+  </g>
+  <g id="inner">
+   <path d="M0-249Q-26-270-23-299Q-22-318 0-322Q22-318 23-299Q26-270 0-249ZM0-266C-31-293-9-318 0-314C9-318 31-293 0-266Z"/>
+   <circle cy="-302" r="8"/><circle cy="-302" r="3" fill="#efb44f"/>
+   <path d="M0-274l2-14-2 2-2-2Z"/>
+  </g>
+  <g id="one">
+   <use xlink:href="#leaf"/><use xlink:href="#arch" transform="rotate(7.5)"/>
+   <use xlink:href="#inner"/><use xlink:href="#inner" transform="rotate(7.5)"/>
+   <path d="M0-345q-6 3-6 11t6 10q6-2 6-10t-6-11Z"/>
+   <circle cy="-334" r="2" fill="#efb44f"/>
+  </g>
+  <g id="three"><use xlink:href="#one"/><use xlink:href="#one" transform="rotate(15)"/><use xlink:href="#one" transform="rotate(30)"/></g>
+  <g id="six"><use xlink:href="#three"/><use xlink:href="#three" transform="rotate(45)"/></g>
+ </defs>
+ <circle r="502" stroke-width="1.1"/><circle r="497" stroke-dasharray=".1 7.7" stroke-width="2.7"/>
+ <circle r="486"/><circle r="342" stroke-width="2.2"/><circle r="326" stroke-width="2.2"/><circle r="334" stroke-dasharray="1 7.74" stroke-width="3.5"/>
+ <use xlink:href="#six"/><use xlink:href="#six" transform="rotate(90)"/><use xlink:href="#six" transform="rotate(180)"/><use xlink:href="#six" transform="rotate(270)"/>
+ <circle r="251"/><circle r="244" stroke-width="2"/><circle r="237" stroke-dasharray=".2 7.56" stroke-width="2"/>
+</svg>

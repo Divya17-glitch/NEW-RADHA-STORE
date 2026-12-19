@@ -1,0 +1,1207 @@
+{
+  "public/collections/about.webp": {
+    "bytes": 166900,
+    "sha256": "13e0be52bc094bc7cfb1ae3af0409b087fce945e3d803812de0ad40578cf953e"
+  },
+  "public/collections/fashion-accessories.webp": {
+    "category": "fashion-accessories",
+    "name": "Fashion Accessories",
+    "bytes": 191758,
+    "sha256": "39dbd07aef841a5816d663ebf3afed344053bfd16f0da332bca3291a662a096c"
+  },
+  "public/collections/fashion.webp": {
+    "category": "fashion",
+    "name": "Fashion",
+    "bytes": 115626,
+    "sha256": "4748488a2aff0d6e9581e8e468b941129ae0ef7f5115c6359faaa4a014b2a3d2"
+  },
+  "public/collections/home-decor.webp": {
+    "category": "home-decor",
+    "name": "Home Decor",
+    "bytes": 174634,
+    "sha256": "d4e58f5c9c71ae3bd9d5ae4f3fc09383e30c8d231e3da56a951e4c4d20c684f4"
+  },
+  "public/collections/kid-toy.webp": {
+    "category": "kid-toy",
+    "name": "Kid Toy",
+    "bytes": 170046,
+    "sha256": "61dd6c1f1106f7045b0c79856616eae03a0d7c44ef06e7885b4b53ba41c02dd4"
+  },
+  "public/collections/musical-instruments.webp": {
+    "category": "musical-instruments",
+    "name": "Musical Instruments",
+    "bytes": 169968,
+    "sha256": "5d05853e962cafa3dba328c084776a573a4791526542b31083eaba287cda5546"
+  },
+  "public/collections/puja-worship.webp": {
+    "category": "puja-worship",
+    "name": "Puja & Worship",
+    "bytes": 160600,
+    "sha256": "5b02d0a544826ab5c1c0f278a43d2135150c16c7ad0d351e4ce014328c310e8b"
+  },
+  "public/collections/yantras-crystals.webp": {
+    "category": "yantras-crystals",
+    "name": "Yantras & Crystals",
+    "bytes": 174856,
+    "sha256": "829d32d166d342f87b28789102d9c96bc6337698c7d5ed1d8664fd532d252ec4"
+  },
+  "public/gallery/store-1.webp": {
+    "gallery": "A brass bell suspended inside an Om display",
+    "bytes": 30656,
+    "sha256": "95f253d21f207046704bca7acab7f93d392ea73311bffef606dfdbd39898d1ea"
+  },
+  "public/gallery/store-2.webp": {
+    "gallery": "Ornate idols on a round display table at Radha Store",
+    "bytes": 131884,
+    "sha256": "fd18290150cd193b2b53b3673c43fd0dfab5c4d88c6257366d051563d7e779bf"
+  },
+  "public/gallery/store-3.webp": {
+    "gallery": "A richly dressed Radharaman with flowers and a golden fan",
+    "bytes": 73676,
+    "sha256": "5c85089a0d86e12c3d06facd6dc2bf7d3eddfaa16f222bfe0a20ddfcefa5e06c"
+  },
+  "public/gallery/store-4.webp": {
+    "gallery": "Detailed Narsingha idol at Radha Store",
+    "bytes": 84420,
+    "sha256": "b44a197c3a22620b4eb9691fb79fc5567df4829fde9e4e797462605965389b58"
+  },
+  "public/gallery/store-5.webp": {
+    "gallery": "Framed art and hand-painted wall decor on display",
+    "bytes": 78316,
+    "sha256": "df6324cefac3a15572d7a49103cb057ab4ec084f746f13c1d1c796bc110abcd4"
+  },
+  "public/gallery/store-6.webp": {
+    "gallery": "Dressed Radha and Krishna figures in the shop",
+    "bytes": 103046,
+    "sha256": "5a2c013bdcab6005ecc64d14f8764a739b1ae103c3b3fa7ca3ccda785ce42342"
+  },
+  "public/gallery/store-7.webp": {
+    "gallery": "Brass idols, ornaments and puja accessories on our shelves",
+    "bytes": 138948,
+    "sha256": "6d13cd4b604cf1fafdc8b8c8bf2d96408167b04a8bd5bfcabb0baac02c1cdc42"
+  },
+  "public/images/atmosphere.webp": {
+    "bytes": 91312,
+    "sha256": "8457b4262faa4b880532c63144a6df1307537c8ba0d2378e38d2da6e7768ad15"
+  },
+  "public/images/aura.svg": {
+    "bytes": 2502,
+    "sha256": "f51904a5ae2fdd69e2a580496504a28fe27f79b6411d7b6b6f227f71a7158028"
+  },
+  "public/images/diya-small.webp": {
+    "bytes": 158902,
+    "sha256": "63c1e01bc9832ee198a551f5506b25ed8e20a299039bb4a5ecd03d95030edba1"
+  },
+  "public/images/diya.webp": {
+    "bytes": 439496,
+    "sha256": "4e7a2409e6344b4cdc0cc3e942f0e470f19b8e271bb172afb3019040e01e9a16"
+  },
+  "public/products/ac01.webp": {
+    "sku": "ac01",
+    "name": "Tote Bags",
+    "category": "fashion-accessories",
+    "subcategory": "bags-wraps",
+    "bytes": 35426,
+    "sha256": "22041fd3ce6f25c69e3cf9206f81d4d3684e0825152eeb6d589b5a313992a98b"
+  },
+  "public/products/ac02.webp": {
+    "sku": "ac02",
+    "name": "Stoles",
+    "category": "fashion-accessories",
+    "subcategory": "bags-wraps",
+    "bytes": 50688,
+    "sha256": "5560cdd2d39ed602b4ae42bbdc18b42c2007db26198be269d5b4f06a5fea088d"
+  },
+  "public/products/ac03.webp": {
+    "sku": "ac03",
+    "name": "Scarfs",
+    "category": "fashion-accessories",
+    "subcategory": "bags-wraps",
+    "bytes": 39928,
+    "sha256": "d7d3c65e1919da3f8bd71eac6bb584625170f583f4c0fcc3e82322e07a51b8a9"
+  },
+  "public/products/ac04.webp": {
+    "sku": "ac04",
+    "name": "Towels",
+    "category": "fashion-accessories",
+    "subcategory": "bags-wraps",
+    "bytes": 46336,
+    "sha256": "89e6ec1f850b7bd9e8c61d095d702bd585e104b5511f2f4ddbb4c3fe235cf5fe"
+  },
+  "public/products/ac05.webp": {
+    "sku": "ac05",
+    "name": "Harinam Chadar",
+    "category": "fashion-accessories",
+    "subcategory": "bags-wraps",
+    "bytes": 41322,
+    "sha256": "7361b67f62ef75de0ba98d5efe25be4f9c4c29a7c34876b5dd894938ebbc918c"
+  },
+  "public/products/ac06.webp": {
+    "sku": "ac06",
+    "name": "Shawl Dupatta",
+    "category": "fashion-accessories",
+    "subcategory": "bags-wraps",
+    "bytes": 48122,
+    "sha256": "dc6fd0c5203dd1838aa548c4a46d10f6f9126faa4a594b69747388cf4cc2230f"
+  },
+  "public/products/ac07.webp": {
+    "sku": "ac07",
+    "name": "Earrings",
+    "category": "fashion-accessories",
+    "subcategory": "jewellery-adornments",
+    "bytes": 40162,
+    "sha256": "3fb01d5812486876640cb0826b5b31a4842e481226b9de0e540cf3ee255396b2"
+  },
+  "public/products/ac08.webp": {
+    "sku": "ac08",
+    "name": "Pendants",
+    "category": "fashion-accessories",
+    "subcategory": "jewellery-adornments",
+    "bytes": 44262,
+    "sha256": "5a86c0ae3027f85fca8429c0c23cce635f97abcbe2f1d87e1296792e2f6d6a55"
+  },
+  "public/products/ac09.webp": {
+    "sku": "ac09",
+    "name": "Conch Bangles",
+    "category": "fashion-accessories",
+    "subcategory": "jewellery-adornments",
+    "bytes": 29028,
+    "sha256": "9d1ed7ae3ba08dbe1f5c34944adf7306b6e0a6b2dbc25eec1ab093f0fd095b7b"
+  },
+  "public/products/ac10.webp": {
+    "sku": "ac10",
+    "name": "Oxidized Bangles",
+    "category": "fashion-accessories",
+    "subcategory": "jewellery-adornments",
+    "bytes": 46210,
+    "sha256": "acc2cbbaa8eea29e1d27a062a370b0fc7bf3c3360570630a8efb086b25160dff"
+  },
+  "public/products/fa01.webp": {
+    "sku": "fa01",
+    "name": "Long Kurta",
+    "category": "fashion",
+    "subcategory": "men",
+    "bytes": 17754,
+    "sha256": "b68d876282416a6e2dcba0b950632cbc12bd5a362669dd0f2bffe48c0c0f14e3"
+  },
+  "public/products/fa02.webp": {
+    "sku": "fa02",
+    "name": "Short Kurta",
+    "category": "fashion",
+    "subcategory": "men",
+    "bytes": 16992,
+    "sha256": "bfa710ddeb173d14510dff47314e6f1519333ec7495e85f9bbc33242aab1820a"
+  },
+  "public/products/fa03.webp": {
+    "sku": "fa03",
+    "name": "Bagalbandi",
+    "category": "fashion",
+    "subcategory": "men",
+    "bytes": 18428,
+    "sha256": "4308e101f971a65d49b3f9847b12a982cca0e662ecd7e68c2197ca1457811de4"
+  },
+  "public/products/fa04.webp": {
+    "sku": "fa04",
+    "name": "Shirt",
+    "category": "fashion",
+    "subcategory": "men",
+    "bytes": 17708,
+    "sha256": "82f5f30eb693f9ad1f2aaa323f156cd9e59ef4ed5dddaaeec5cda1f38a6416cb"
+  },
+  "public/products/fa05.webp": {
+    "sku": "fa05",
+    "name": "Jacket",
+    "category": "fashion",
+    "subcategory": "men",
+    "bytes": 21718,
+    "sha256": "402c3ce2d97c5a52fa13bdb884cf8b7dfe6f34e11b778fc4d8820cb73c6a488a"
+  },
+  "public/products/fa06.webp": {
+    "sku": "fa06",
+    "name": "Dhoti & Chadara",
+    "category": "fashion",
+    "subcategory": "men",
+    "bytes": 22562,
+    "sha256": "688c8fbefbf7676e856a2d40d69765e3618d2f5a24425cd6b52315d2f7c7bb72"
+  },
+  "public/products/fa07.webp": {
+    "sku": "fa07",
+    "name": "Linen Pants",
+    "category": "fashion",
+    "subcategory": "men",
+    "bytes": 14858,
+    "sha256": "64d9112c7fc1535bedfb90b2632382f09a6713fbde534216d6f97212173bdd4c"
+  },
+  "public/products/fa08.webp": {
+    "sku": "fa08",
+    "name": "ISKCON Gopi Dress",
+    "category": "fashion",
+    "subcategory": "women",
+    "bytes": 21408,
+    "sha256": "3eb39d8e75f7f82aa53d37fb2bd1922d331a1ae561fa1fbdb814592f5698a523"
+  },
+  "public/products/fa09.webp": {
+    "sku": "fa09",
+    "name": "ISKCON Anarkali Dress",
+    "category": "fashion",
+    "subcategory": "women",
+    "bytes": 18914,
+    "sha256": "ac21d9d984b6690878964742bc8683d7aed44a251ad20bac1e4b30bbd1752687"
+  },
+  "public/products/fa10.webp": {
+    "sku": "fa10",
+    "name": "Long Kurti",
+    "category": "fashion",
+    "subcategory": "women",
+    "bytes": 21748,
+    "sha256": "0b203ed0eaaa9ea09d5c311ccadac29968b6d2c06d0e2272512f9a39850f17b2"
+  },
+  "public/products/fa11.webp": {
+    "sku": "fa11",
+    "name": "Short Kurti",
+    "category": "fashion",
+    "subcategory": "women",
+    "bytes": 14500,
+    "sha256": "a459f2b503cfa5241bdbf9458cb8a3364599318285e1138e8d8453ccb73c2ea9"
+  },
+  "public/products/fa12.webp": {
+    "sku": "fa12",
+    "name": "Kurti Set",
+    "category": "fashion",
+    "subcategory": "women",
+    "bytes": 20782,
+    "sha256": "94b1585bbbcf38c9ba7d58535c382395457547c8c9ba205d00790f06dfd58c99"
+  },
+  "public/products/fa13.webp": {
+    "sku": "fa13",
+    "name": "Linen Pants",
+    "category": "fashion",
+    "subcategory": "women",
+    "bytes": 12946,
+    "sha256": "79cecbeeebc8b9ea225b14f691601267f5fbcf38b12a8d42ef464ec4b86842cd"
+  },
+  "public/products/fa14.webp": {
+    "sku": "fa14",
+    "name": "Co-Ord Set",
+    "category": "fashion",
+    "subcategory": "women",
+    "bytes": 20998,
+    "sha256": "009ac382d0122098e1e8ed218e9d89b5250f84b1de358b8cc192e3a3d9f1a72e"
+  },
+  "public/products/fa15.webp": {
+    "sku": "fa15",
+    "name": "Lounge Set",
+    "category": "fashion",
+    "subcategory": "women",
+    "bytes": 13934,
+    "sha256": "44eae5a52bdd083e109745a7dffdeabd1cfeb7e0aa508630595f5e55b003efc9"
+  },
+  "public/products/fa16.webp": {
+    "sku": "fa16",
+    "name": "Blouse",
+    "category": "fashion",
+    "subcategory": "women",
+    "bytes": 21198,
+    "sha256": "b46ebeb78717c8c367bf34b2453f3cd6e093e5883297e7aff7fa9ce9b70a76d7"
+  },
+  "public/products/fa17.webp": {
+    "sku": "fa17",
+    "name": "Under Skirts",
+    "category": "fashion",
+    "subcategory": "women",
+    "bytes": 14074,
+    "sha256": "c4d721f612b9cf2b7662a9327af5cdb8e94e7db435adcbd845f302428a330b01"
+  },
+  "public/products/fa18.webp": {
+    "sku": "fa18",
+    "name": "Sarees",
+    "category": "fashion",
+    "subcategory": "women",
+    "bytes": 19150,
+    "sha256": "44c0ade836a78115837902b5766da7098a1de002ece105e6ba173dae2757a1d5"
+  },
+  "public/products/fa19.webp": {
+    "sku": "fa19",
+    "name": "A-Line One-Piece",
+    "category": "fashion",
+    "subcategory": "women",
+    "bytes": 20610,
+    "sha256": "44fbdee4a91347f323b0f01bb8004e50c979e963590d2baa1383cfb56d8e7f42"
+  },
+  "public/products/fa20.webp": {
+    "sku": "fa20",
+    "name": "Gopi Dress",
+    "category": "fashion",
+    "subcategory": "kids",
+    "bytes": 18758,
+    "sha256": "5ca616fa0d9fc17e4b7e78c5cc8735e4e4379cd0f731f35370e68b41c5465458"
+  },
+  "public/products/fa21.webp": {
+    "sku": "fa21",
+    "name": "Anarkali Dress",
+    "category": "fashion",
+    "subcategory": "kids",
+    "bytes": 17128,
+    "sha256": "d59aa3de663b8270dc716e9441b0c89f8613b377efdd1477cb9b4939de0698af"
+  },
+  "public/products/fa22.webp": {
+    "sku": "fa22",
+    "name": "Frock",
+    "category": "fashion",
+    "subcategory": "kids",
+    "bytes": 20028,
+    "sha256": "7759733667f56e4deca679f073d74aa2e7c669203af35f0d7fd75d905608bab5"
+  },
+  "public/products/fa23.webp": {
+    "sku": "fa23",
+    "name": "Kurta",
+    "category": "fashion",
+    "subcategory": "kids",
+    "bytes": 16484,
+    "sha256": "711a1600a0b74532559349c90c78d7a748a1b696ee62b8ca82021026f6514771"
+  },
+  "public/products/fa24.webp": {
+    "sku": "fa24",
+    "name": "Pajama",
+    "category": "fashion",
+    "subcategory": "kids",
+    "bytes": 12680,
+    "sha256": "30ac273635a12cf9a26f3ff66421b05ff12db4a0234122b2e6ab6f2bc6d57b8b"
+  },
+  "public/products/hd01.webp": {
+    "sku": "hd01",
+    "name": "Wall Hangings",
+    "category": "home-decor",
+    "subcategory": "wall-table",
+    "bytes": 55406,
+    "sha256": "8248418c9f4bd25cec6058d92c0d096cdf0ad71e411380d89f49e828b50c2242"
+  },
+  "public/products/hd02.webp": {
+    "sku": "hd02",
+    "name": "Table Stand Frames",
+    "category": "home-decor",
+    "subcategory": "wall-table",
+    "bytes": 44518,
+    "sha256": "1bb6d3423e5ca1d449b132c564054141ac25ffa7fd4fdf400252619716037fd4"
+  },
+  "public/products/hd03.webp": {
+    "sku": "hd03",
+    "name": "Table Clocks",
+    "category": "home-decor",
+    "subcategory": "wall-table",
+    "bytes": 26356,
+    "sha256": "464189a3c04d9e0284c1cbc017f2f3407bbc8a90fb1119375bb61fb4ece638b0"
+  },
+  "public/products/hd04.webp": {
+    "sku": "hd04",
+    "name": "Painting & Photos",
+    "category": "home-decor",
+    "subcategory": "wall-table",
+    "bytes": 34218,
+    "sha256": "ce79e9519d92bea76a0f2db47c5b1baf342cae5d2a8d40cd22d304b80a20b367"
+  },
+  "public/products/hd05.webp": {
+    "sku": "hd05",
+    "name": "Wooden Paintings",
+    "category": "home-decor",
+    "subcategory": "wall-table",
+    "bytes": 58074,
+    "sha256": "f83fb5bec35b5ff6ca98a401980a632505fb3b6d44137339dd1bb2a1a368542f"
+  },
+  "public/products/hd06.webp": {
+    "sku": "hd06",
+    "name": "Wind Chimes",
+    "category": "home-decor",
+    "subcategory": "decorative-accents",
+    "bytes": 28102,
+    "sha256": "d2f4621a03c100a7e11d7cce8d5d34f2f3faad9c2afed91e6dfc61ad483f988f"
+  },
+  "public/products/hd07.webp": {
+    "sku": "hd07",
+    "name": "Showpiece Boxes",
+    "category": "home-decor",
+    "subcategory": "decorative-accents",
+    "bytes": 44616,
+    "sha256": "16e6767848f9180ebb520864e551379ef66c67f3af6f6e972e7b1bb1e5aaadad"
+  },
+  "public/products/hd08.webp": {
+    "sku": "hd08",
+    "name": "Decorative Drawer",
+    "category": "home-decor",
+    "subcategory": "decorative-accents",
+    "bytes": 45144,
+    "sha256": "0a901c7c1845f44d6f8fafbcd608a86cbcc3b918bd256d65fbfeb783df201651"
+  },
+  "public/products/hd09.webp": {
+    "sku": "hd09",
+    "name": "Artificial Birds",
+    "category": "home-decor",
+    "subcategory": "decorative-accents",
+    "bytes": 32538,
+    "sha256": "8c5e794fa4a5980c73fe6e54ed6ae1c1f1b5eae01d27840746dc73a2e14899c4"
+  },
+  "public/products/hd10.webp": {
+    "sku": "hd10",
+    "name": "Cow Idol",
+    "category": "home-decor",
+    "subcategory": "decorative-accents",
+    "bytes": 36990,
+    "sha256": "b904011269c94cd923a04dd08401eba4d92201c2acee934a41092877984f4622"
+  },
+  "public/products/hd11.webp": {
+    "sku": "hd11",
+    "name": "Artificial Showpieces",
+    "category": "home-decor",
+    "subcategory": "showpieces-figurines",
+    "bytes": 42396,
+    "sha256": "34b7b2db28436b3833aef4e1a510f4739d434460dc43d184aa2c1dce7f6bfbaa"
+  },
+  "public/products/hd12.webp": {
+    "sku": "hd12",
+    "name": "Metal Showpieces",
+    "category": "home-decor",
+    "subcategory": "showpieces-figurines",
+    "bytes": 45778,
+    "sha256": "1bea8a6e8282f1305e37df3e2060de971953205d4ae286fd2a6ccf1796197753"
+  },
+  "public/products/hd13.webp": {
+    "sku": "hd13",
+    "name": "Wooden Showpieces",
+    "category": "home-decor",
+    "subcategory": "showpieces-figurines",
+    "bytes": 39130,
+    "sha256": "673174cbbd25ab4eb9f76873c2cb7ba2eecc0ace51f741444be30c94d5a78260"
+  },
+  "public/products/hd14.webp": {
+    "sku": "hd14",
+    "name": "Ceramic Showpieces",
+    "category": "home-decor",
+    "subcategory": "showpieces-figurines",
+    "bytes": 36422,
+    "sha256": "07ca2e19f278cdbc3dd109d4b2a66d5dab0348040db59134cce363f14561780f"
+  },
+  "public/products/hd15.webp": {
+    "sku": "hd15",
+    "name": "Other Decor",
+    "category": "home-decor",
+    "subcategory": "showpieces-figurines",
+    "bytes": 28722,
+    "sha256": "b6cf27a81b09248ccc3524f681877ecdbf7bd12b11d26c05480a26925b54985e"
+  },
+  "public/products/kt01.webp": {
+    "sku": "kt01",
+    "name": "Chase Game",
+    "category": "kid-toy",
+    "subcategory": "toys-puzzles",
+    "bytes": 49126,
+    "sha256": "0e2afbae20312f46ca77c609609009b1911df5b70e216fef90106b523142b27c"
+  },
+  "public/products/kt02.webp": {
+    "sku": "kt02",
+    "name": "Wooden Puzzles",
+    "category": "kid-toy",
+    "subcategory": "toys-puzzles",
+    "bytes": 55026,
+    "sha256": "7e667eebbdaf0dfd044fe25a2dedab3363fd5dd63565f00fb2d3a77c3b2b3f4e"
+  },
+  "public/products/kt03.webp": {
+    "sku": "kt03",
+    "name": "Soft Krishna Dolls",
+    "category": "kid-toy",
+    "subcategory": "toys-puzzles",
+    "bytes": 41156,
+    "sha256": "d226d059ecac412a1411f38b3defbc7baf604101b5bbfc4365ddaeda5c623ea6"
+  },
+  "public/products/kt04.webp": {
+    "sku": "kt04",
+    "name": "Soft Dolls",
+    "category": "kid-toy",
+    "subcategory": "toys-puzzles",
+    "bytes": 39478,
+    "sha256": "fc6b6ea94abd3179d8a6eaa2fbf25f82b54d852bfac76b6c544987223b1453fb"
+  },
+  "public/products/mi01.webp": {
+    "sku": "mi01",
+    "name": "Mridangams",
+    "category": "musical-instruments",
+    "subcategory": "instruments",
+    "bytes": 43032,
+    "sha256": "aa0eae7d0ce867b3ef3c94865175a6736cdc0ea4c6c20cec7354f3dae8c61dee"
+  },
+  "public/products/mi02.webp": {
+    "sku": "mi02",
+    "name": "Kartal",
+    "category": "musical-instruments",
+    "subcategory": "instruments",
+    "bytes": 36874,
+    "sha256": "9b9186f21eca8ff19398656f70942ad9ea4658707197fe083c86dee3b70267a5"
+  },
+  "public/products/mi03.webp": {
+    "sku": "mi03",
+    "name": "Happy Drums",
+    "category": "musical-instruments",
+    "subcategory": "instruments",
+    "bytes": 38480,
+    "sha256": "da91914d88324065996d06407ba7cc667b28adfe0f412bd69980257067170c93"
+  },
+  "public/products/mi04.webp": {
+    "sku": "mi04",
+    "name": "Singing Bowls",
+    "category": "musical-instruments",
+    "subcategory": "instruments",
+    "bytes": 31292,
+    "sha256": "3519e2d960b191782ad912054d9ebaa50a4ab2b6e0131f2a22c749d17e9cc787"
+  },
+  "public/products/mi05.webp": {
+    "sku": "mi05",
+    "name": "Hand Pan",
+    "category": "musical-instruments",
+    "subcategory": "instruments",
+    "bytes": 28188,
+    "sha256": "31e120e36f316f121024c752cae3dd7ec6392ca0d5f3d9595148e58c86e49806"
+  },
+  "public/products/mi06.webp": {
+    "sku": "mi06",
+    "name": "Pantham",
+    "category": "musical-instruments",
+    "subcategory": "instruments",
+    "bytes": 33860,
+    "sha256": "554b89facb72e55d66f5953aac199af335c3f5070cea7452906ef853a873dab3"
+  },
+  "public/products/mi07.webp": {
+    "sku": "mi07",
+    "name": "Darbooka",
+    "category": "musical-instruments",
+    "subcategory": "instruments",
+    "bytes": 37250,
+    "sha256": "bf412bf5b627ec1db77a3d416cee224ad26ccda393d67d835fe4032ca7ec850a"
+  },
+  "public/products/mi08.webp": {
+    "sku": "mi08",
+    "name": "Whompers",
+    "category": "musical-instruments",
+    "subcategory": "instruments",
+    "bytes": 35860,
+    "sha256": "06c901b414d22fa925ec24742531a59b162004a203ff199edb409a53fb29d7e9"
+  },
+  "public/products/pw01.webp": {
+    "sku": "pw01",
+    "name": "Radha Krishna",
+    "category": "puja-worship",
+    "subcategory": "god-idols",
+    "bytes": 29638,
+    "sha256": "6fe73edf2513d375675c4aae239d68b9948819697aca51b19681cbcf90780176"
+  },
+  "public/products/pw02.webp": {
+    "sku": "pw02",
+    "name": "Single Krishna",
+    "category": "puja-worship",
+    "subcategory": "god-idols",
+    "bytes": 21228,
+    "sha256": "a6e1793b0857c6b099c93c3b2c19e6ef96910597b3cb819d053ce11dad8f91db"
+  },
+  "public/products/pw03.webp": {
+    "sku": "pw03",
+    "name": "Narsingha Bhagawan",
+    "category": "puja-worship",
+    "subcategory": "god-idols",
+    "bytes": 27460,
+    "sha256": "70612a89ec9f19f1f4148c86815fd7c5ed1c43ce7c6d239090ab3cb00c488d29"
+  },
+  "public/products/pw04.webp": {
+    "sku": "pw04",
+    "name": "Laxmi Narsingha Bhagawan",
+    "category": "puja-worship",
+    "subcategory": "god-idols",
+    "bytes": 28352,
+    "sha256": "67b71cdb7b9d7e497e8f17f44b75bfb0e0323745e7d370d3f827be459d1906c3"
+  },
+  "public/products/pw05.webp": {
+    "sku": "pw05",
+    "name": "Ganesha",
+    "category": "puja-worship",
+    "subcategory": "god-idols",
+    "bytes": 29386,
+    "sha256": "c84d61ca6627c30e84d7db7158d6362e8f67d6b347873f159db0bb6ca183412a"
+  },
+  "public/products/pw06.webp": {
+    "sku": "pw06",
+    "name": "Laxmi",
+    "category": "puja-worship",
+    "subcategory": "god-idols",
+    "bytes": 25974,
+    "sha256": "b054c01d99ec6e91bdbaa95e7d631e6761fe8ef662c0815b08c2b5f7572b0ddc"
+  },
+  "public/products/pw07.webp": {
+    "sku": "pw07",
+    "name": "Saraswati",
+    "category": "puja-worship",
+    "subcategory": "god-idols",
+    "bytes": 25896,
+    "sha256": "d85dc8ccd0525f75398c9dcc8058d09a0fc0a2b4ea2e70e2cae2354c1920adbe"
+  },
+  "public/products/pw08.webp": {
+    "sku": "pw08",
+    "name": "Shiva",
+    "category": "puja-worship",
+    "subcategory": "god-idols",
+    "bytes": 25164,
+    "sha256": "542530e4dea5734b91443fa545b48a012d48254899c0f723b6a8e1a28a550931"
+  },
+  "public/products/pw09.webp": {
+    "sku": "pw09",
+    "name": "Narayan Bhagawan",
+    "category": "puja-worship",
+    "subcategory": "god-idols",
+    "bytes": 24090,
+    "sha256": "9951f18ee2e35aed725372e7d39f35b278985ad7e7d68f5fef9ec3f7be3eb9f7"
+  },
+  "public/products/pw10.webp": {
+    "sku": "pw10",
+    "name": "Narayan Laxmi",
+    "category": "puja-worship",
+    "subcategory": "god-idols",
+    "bytes": 48098,
+    "sha256": "43bf4cc2947ec49fd0b0d42e041ec84852ba497d25f10756dc4cd727be9739d4"
+  },
+  "public/products/pw11.webp": {
+    "sku": "pw11",
+    "name": "Brahma",
+    "category": "puja-worship",
+    "subcategory": "god-idols",
+    "bytes": 25418,
+    "sha256": "59f33e55e25186b8a3ca64f02bffc7224709857fb3e9646b7e03b367be6e8b51"
+  },
+  "public/products/pw12.webp": {
+    "sku": "pw12",
+    "name": "Shiva Family",
+    "category": "puja-worship",
+    "subcategory": "god-idols",
+    "bytes": 31028,
+    "sha256": "e3f6d63354bf4e642a9575fb791f7b5fd380da9d54a624a2183b521e9c6ad146"
+  },
+  "public/products/pw13.webp": {
+    "sku": "pw13",
+    "name": "Cow Krishna",
+    "category": "puja-worship",
+    "subcategory": "god-idols",
+    "bytes": 21368,
+    "sha256": "52ef64fef7ebacde321af4c01007b4632cdfeec8b5f9690f2622f01532a06be4"
+  },
+  "public/products/pw14.webp": {
+    "sku": "pw14",
+    "name": "Durga",
+    "category": "puja-worship",
+    "subcategory": "god-idols",
+    "bytes": 27124,
+    "sha256": "6e9eab606c2f91b2201fc6456461637ad172509a921259c5ee025f0f6713ffd0"
+  },
+  "public/products/pw15.webp": {
+    "sku": "pw15",
+    "name": "Hanuman",
+    "category": "puja-worship",
+    "subcategory": "god-idols",
+    "bytes": 21304,
+    "sha256": "338ee66c670aa8fda650ef96d8554e7f67549ea5ab055d3b9d2311569da0f90e"
+  },
+  "public/products/pw16.webp": {
+    "sku": "pw16",
+    "name": "Dattatreya",
+    "category": "puja-worship",
+    "subcategory": "god-idols",
+    "bytes": 23242,
+    "sha256": "89bfed8abd92811c61311263da31fe696a67da8ad403d2d921d9374f5b5b7ac4"
+  },
+  "public/products/pw17.webp": {
+    "sku": "pw17",
+    "name": "Varah Deva",
+    "category": "puja-worship",
+    "subcategory": "god-idols",
+    "bytes": 20182,
+    "sha256": "6f98d82c12fe9e4475062679ac865c5dc2f85c1e4d58425c7c2d756ef425116a"
+  },
+  "public/products/pw18.webp": {
+    "sku": "pw18",
+    "name": "Varah Devi",
+    "category": "puja-worship",
+    "subcategory": "god-idols",
+    "bytes": 23728,
+    "sha256": "5962b492f4b11c3b0028c139b433b801d680117be975244a88b55dce8a84d493"
+  },
+  "public/products/pw19.webp": {
+    "sku": "pw19",
+    "name": "Ram Darbar",
+    "category": "puja-worship",
+    "subcategory": "god-idols",
+    "bytes": 34086,
+    "sha256": "b85f9cf18d6ea72deee0cb4e025e683129ebcdca9f3336c9c470d7f4d0aec5a1"
+  },
+  "public/products/pw20.webp": {
+    "sku": "pw20",
+    "name": "Garudaji",
+    "category": "puja-worship",
+    "subcategory": "god-idols",
+    "bytes": 24866,
+    "sha256": "a418f47905fca9976396db0f74b215607da70792738827f1b7e70bb5d85fa2cb"
+  },
+  "public/products/pw21.webp": {
+    "sku": "pw21",
+    "name": "Vrindadevi",
+    "category": "puja-worship",
+    "subcategory": "god-idols",
+    "bytes": 22618,
+    "sha256": "c325a3d7ab9f1549747d189822bd15596003edc625d7b3dfad50454d7192f354"
+  },
+  "public/products/pw22.webp": {
+    "sku": "pw22",
+    "name": "Anna Purna",
+    "category": "puja-worship",
+    "subcategory": "god-idols",
+    "bytes": 25098,
+    "sha256": "19ea1a324a8d2c62590821c1e002176290a5f10499541096008c98615193fb50"
+  },
+  "public/products/pw23.webp": {
+    "sku": "pw23",
+    "name": "Kubera",
+    "category": "puja-worship",
+    "subcategory": "god-idols",
+    "bytes": 25002,
+    "sha256": "257fd7c436bc6a208390ccda5b795fc8b4e01b0f69ddde34af70d9b75b569ad6"
+  },
+  "public/products/pw24.webp": {
+    "sku": "pw24",
+    "name": "Jagannath Balabhadra Subhadra",
+    "category": "puja-worship",
+    "subcategory": "god-idols",
+    "bytes": 33250,
+    "sha256": "7148419171d15aa6d6e4c0ee9176cb7381bfc0158023ed913b2239c47159da07"
+  },
+  "public/products/pw25.webp": {
+    "sku": "pw25",
+    "name": "Conch",
+    "category": "puja-worship",
+    "subcategory": "puja-accessories",
+    "bytes": 22798,
+    "sha256": "17f9fd5fd8d8f9d7e07c138aee265d0aab398ffa5606b9d3a08d972040038e4f"
+  },
+  "public/products/pw26.webp": {
+    "sku": "pw26",
+    "name": "Conch Stand",
+    "category": "puja-worship",
+    "subcategory": "puja-accessories",
+    "bytes": 29678,
+    "sha256": "f4d266fccced8fe738b1cbf776a4833b8089533fc038bd460224d60d9e9e8de0"
+  },
+  "public/products/pw27.webp": {
+    "sku": "pw27",
+    "name": "Incense Stick Stand",
+    "category": "puja-worship",
+    "subcategory": "puja-accessories",
+    "bytes": 31388,
+    "sha256": "40c595327f1e59fa9bf72b2dacc8952f2b1c64f95097a484a395ce5602128ead"
+  },
+  "public/products/pw28.webp": {
+    "sku": "pw28",
+    "name": "Hand Bell-Ghanti",
+    "category": "puja-worship",
+    "subcategory": "puja-accessories",
+    "bytes": 30338,
+    "sha256": "ec3788d5d1aefe1c3ec6bb98192cf5dd3d0c0f9b06a21878f61ad5ca3ea3d7f6"
+  },
+  "public/products/pw29.webp": {
+    "sku": "pw29",
+    "name": "Puja Thali",
+    "category": "puja-worship",
+    "subcategory": "puja-accessories",
+    "bytes": 41214,
+    "sha256": "697bad7ead4f549a6373641d974e5155c1f641574be2101910c7c4f5f474e5d5"
+  },
+  "public/products/pw30.webp": {
+    "sku": "pw30",
+    "name": "Dhoop Burner",
+    "category": "puja-worship",
+    "subcategory": "puja-accessories",
+    "bytes": 33730,
+    "sha256": "90fee6091e14e4e1a6365785f406e9f94f98d37b1f1fd2441db4f04a35fc090b"
+  },
+  "public/products/pw31.webp": {
+    "sku": "pw31",
+    "name": "Oil Lamp",
+    "category": "puja-worship",
+    "subcategory": "puja-accessories",
+    "bytes": 28590,
+    "sha256": "9dddeb42461e7b074a68ed43202261250a9bd6ae8f5f58014839cc1ebd5f96cf"
+  },
+  "public/products/pw32.webp": {
+    "sku": "pw32",
+    "name": "Dhoop Kone Stand",
+    "category": "puja-worship",
+    "subcategory": "puja-accessories",
+    "bytes": 28852,
+    "sha256": "7d15a26a0a9419c9adbd73f69fda45434bfba569c244bdba6b5c75350754b2ab"
+  },
+  "public/products/pw33.webp": {
+    "sku": "pw33",
+    "name": "Temples",
+    "category": "puja-worship",
+    "subcategory": "puja-accessories",
+    "bytes": 40136,
+    "sha256": "7f5f52fa62cdbc91ac03d487dc8b008089fed4db1751adf37dbbd869af39b55e"
+  },
+  "public/products/pw34.webp": {
+    "sku": "pw34",
+    "name": "Jhula",
+    "category": "puja-worship",
+    "subcategory": "puja-accessories",
+    "bytes": 35766,
+    "sha256": "74cfebe743c31c44d300d361cb5d5b697da21609387d846dffc2a19b8b6994e7"
+  },
+  "public/products/pw35.webp": {
+    "sku": "pw35",
+    "name": "Dhoopa Kone",
+    "category": "puja-worship",
+    "subcategory": "incense-fragrance",
+    "bytes": 26042,
+    "sha256": "a4f39afc332a29b8964e221732efac2a643d3488b9f2d1e7c829c68442156043"
+  },
+  "public/products/pw36.webp": {
+    "sku": "pw36",
+    "name": "Dhoopa Stick",
+    "category": "puja-worship",
+    "subcategory": "incense-fragrance",
+    "bytes": 36636,
+    "sha256": "7240a2dfb73bc3e3c758ace1e7f19d24c13729c4d6687773ab8f4bd402ea9a13"
+  },
+  "public/products/pw37.webp": {
+    "sku": "pw37",
+    "name": "Incense Stick",
+    "category": "puja-worship",
+    "subcategory": "incense-fragrance",
+    "bytes": 37414,
+    "sha256": "d08bc6f87348b4819016bce43af182cbf43a773aff4ba8bfc71b5d825925728c"
+  },
+  "public/products/pw38.webp": {
+    "sku": "pw38",
+    "name": "Aroma Oils",
+    "category": "puja-worship",
+    "subcategory": "incense-fragrance",
+    "bytes": 26688,
+    "sha256": "655056c37a9ab0a8624c06c502631fff4cefe24ba01d97580263409fc8befe80"
+  },
+  "public/products/pw39.webp": {
+    "sku": "pw39",
+    "name": "Itra",
+    "category": "puja-worship",
+    "subcategory": "incense-fragrance",
+    "bytes": 33392,
+    "sha256": "9a3332bdf4ce30c2df88d51b902e469921d2b6422fe636563e94c5553fbbc2b7"
+  },
+  "public/products/pw40.webp": {
+    "sku": "pw40",
+    "name": "Perfumes",
+    "category": "puja-worship",
+    "subcategory": "incense-fragrance",
+    "bytes": 24812,
+    "sha256": "4c35e6d40d5ccaebfa3998856387193648d6200f5a2ca876baf6f156a22fbb99"
+  },
+  "public/products/yc01.webp": {
+    "sku": "yc01",
+    "name": "Shri Yantra",
+    "category": "yantras-crystals",
+    "subcategory": "yantras",
+    "bytes": 54550,
+    "sha256": "51a8880745725e273a69fd6deb6d5c22a0e5b10c84a3620b4e9e6855d0b94b4d"
+  },
+  "public/products/yc02.webp": {
+    "sku": "yc02",
+    "name": "Shani Yantra",
+    "category": "yantras-crystals",
+    "subcategory": "yantras",
+    "bytes": 61376,
+    "sha256": "75ac902d264b53da22efb61a4ed92ff822020d7d99afacb481682f4db7083321"
+  },
+  "public/products/yc03.webp": {
+    "sku": "yc03",
+    "name": "Nava Grah Yantra",
+    "category": "yantras-crystals",
+    "subcategory": "yantras",
+    "bytes": 54614,
+    "sha256": "979773bafc121b60b458eff8bbad9d0f9c544ba15a642990b9700fdc26dd5910"
+  },
+  "public/products/yc04.webp": {
+    "sku": "yc04",
+    "name": "Sarpa Dosh Yantra",
+    "category": "yantras-crystals",
+    "subcategory": "yantras",
+    "bytes": 59280,
+    "sha256": "e9b8330aea2c7d95dac6c0f31ea3eb2d653be333a2a5224baefe25f9b2209ccb"
+  },
+  "public/products/yc05.webp": {
+    "sku": "yc05",
+    "name": "Laxmi Yantra",
+    "category": "yantras-crystals",
+    "subcategory": "yantras",
+    "bytes": 53824,
+    "sha256": "77c03a54bd549e138a09f10b422cbaf04c16003aa25db0257b113ad0bd793d32"
+  },
+  "public/products/yc06.webp": {
+    "sku": "yc06",
+    "name": "7 Chakra Bracelet",
+    "category": "yantras-crystals",
+    "subcategory": "bracelets-neck-beads",
+    "bytes": 18746,
+    "sha256": "b3e04e09c2e9973e80380e265af572e2e464804f4ca064a39310d1c0bb0b8c9b"
+  },
+  "public/products/yc07.webp": {
+    "sku": "yc07",
+    "name": "Amazonite",
+    "category": "yantras-crystals",
+    "subcategory": "bracelets-neck-beads",
+    "bytes": 16646,
+    "sha256": "c37415f06aa57bf712aed5b0955d105b2544ecffac958f83167ddabb084855b0"
+  },
+  "public/products/yc08.webp": {
+    "sku": "yc08",
+    "name": "Amethyst",
+    "category": "yantras-crystals",
+    "subcategory": "bracelets-neck-beads",
+    "bytes": 16862,
+    "sha256": "22583e066f97cb1b1bc5d8d9367d82440de7924c3517d0e0ff94a0acdbc7da62"
+  },
+  "public/products/yc09.webp": {
+    "sku": "yc09",
+    "name": "Black Obsidian",
+    "category": "yantras-crystals",
+    "subcategory": "bracelets-neck-beads",
+    "bytes": 16518,
+    "sha256": "5db7409181df542a0f7c1270da3ec8784c6596a7688888d32ffe65bb15224136"
+  },
+  "public/products/yc10.webp": {
+    "sku": "yc10",
+    "name": "Black Onyx",
+    "category": "yantras-crystals",
+    "subcategory": "bracelets-neck-beads",
+    "bytes": 13492,
+    "sha256": "8bbf98b9a5e3b877d251f9d4b777e9cc6c21ae9bd4740fd5398d61c34dc636a1"
+  },
+  "public/products/yc11.webp": {
+    "sku": "yc11",
+    "name": "Black Sulemani",
+    "category": "yantras-crystals",
+    "subcategory": "bracelets-neck-beads",
+    "bytes": 17890,
+    "sha256": "daaf6254f326b0756a41bd0e0743acd22a2ee1a73cbd73621006247827bb9fcd"
+  },
+  "public/products/yc12.webp": {
+    "sku": "yc12",
+    "name": "Black Tourmaline",
+    "category": "yantras-crystals",
+    "subcategory": "bracelets-neck-beads",
+    "bytes": 17644,
+    "sha256": "3769f73c759cc99c5e0171c2838772b2cfb2a385b604ee9b6cf0047258667468"
+  },
+  "public/products/yc13.webp": {
+    "sku": "yc13",
+    "name": "Bloodstone",
+    "category": "yantras-crystals",
+    "subcategory": "bracelets-neck-beads",
+    "bytes": 15924,
+    "sha256": "f80d49f735bde2eedb6779b9d3fbb366d958d2e969c535cdd5a47e97db8c4827"
+  },
+  "public/products/yc14.webp": {
+    "sku": "yc14",
+    "name": "Blue Tiger Eye",
+    "category": "yantras-crystals",
+    "subcategory": "bracelets-neck-beads",
+    "bytes": 15958,
+    "sha256": "901e21cbff2a1acb05277711c398665f8cc848fe5b929e78eb632f66158e9942"
+  },
+  "public/products/yc15.webp": {
+    "sku": "yc15",
+    "name": "Carnelian",
+    "category": "yantras-crystals",
+    "subcategory": "bracelets-neck-beads",
+    "bytes": 18394,
+    "sha256": "fd7b1f7c659c57cb35eba4849c7516636b00f697715fb1e0c99435fec5b50584"
+  },
+  "public/products/yc16.webp": {
+    "sku": "yc16",
+    "name": "Cat Eye",
+    "category": "yantras-crystals",
+    "subcategory": "bracelets-neck-beads",
+    "bytes": 18598,
+    "sha256": "3c2b199de6c1eb70c47d1e9adf9ca648f36d48cfe120d6999d8a2d1999059e75"
+  },
+  "public/products/yc17.webp": {
+    "sku": "yc17",
+    "name": "Citrine",
+    "category": "yantras-crystals",
+    "subcategory": "bracelets-neck-beads",
+    "bytes": 20508,
+    "sha256": "ffdc7dbee3ddab4eae442d664ba817b9071882caf7b0d1930eefdcbc8525abd5"
+  },
+  "public/products/yc18.webp": {
+    "sku": "yc18",
+    "name": "Clear Quartz",
+    "category": "yantras-crystals",
+    "subcategory": "bracelets-neck-beads",
+    "bytes": 19792,
+    "sha256": "f429c0c6823723bc072a701a919ae9b010524d4c56f952fffa09a06b7e052318"
+  },
+  "public/products/yc19.webp": {
+    "sku": "yc19",
+    "name": "Fluorite",
+    "category": "yantras-crystals",
+    "subcategory": "bracelets-neck-beads",
+    "bytes": 18004,
+    "sha256": "8e2ef66e51fc9b1eb56777677e753756cf2c7441b3d6c632fd70ef21f4af0d27"
+  },
+  "public/products/yc20.webp": {
+    "sku": "yc20",
+    "name": "Green Aventurine",
+    "category": "yantras-crystals",
+    "subcategory": "bracelets-neck-beads",
+    "bytes": 16608,
+    "sha256": "c9828f0bc06670d28f3647f2ddde3098e58a747ea1a70a06dd076f82197023e4"
+  },
+  "public/products/yc21.webp": {
+    "sku": "yc21",
+    "name": "Green Jade",
+    "category": "yantras-crystals",
+    "subcategory": "bracelets-neck-beads",
+    "bytes": 14774,
+    "sha256": "e816eb2064cd6d5501ecf8a0e773ff91619e90f6209ed1e3ed365ea47888ca7a"
+  },
+  "public/products/yc22.webp": {
+    "sku": "yc22",
+    "name": "Hematite",
+    "category": "yantras-crystals",
+    "subcategory": "bracelets-neck-beads",
+    "bytes": 17314,
+    "sha256": "3bfc85955d3b1c0b899c017f4ce96498ea500af5258e4fa23353bc32b0292207"
+  },
+  "public/products/yc23.webp": {
+    "sku": "yc23",
+    "name": "Howlite",
+    "category": "yantras-crystals",
+    "subcategory": "bracelets-neck-beads",
+    "bytes": 15532,
+    "sha256": "fa0c8c02076497fd537d31eedc26659d94b89b7f7c396444fc71afce6d29d280"
+  },
+  "public/products/yc24.webp": {
+    "sku": "yc24",
+    "name": "Lapis Lazuli",
+    "category": "yantras-crystals",
+    "subcategory": "bracelets-neck-beads",
+    "bytes": 19366,
+    "sha256": "2b19e921b386500c378a618b36bfed38a10f9826238b4e3f7f6767ded8154903"
+  },
+  "public/products/yc25.webp": {
+    "sku": "yc25",
+    "name": "Moonstone",
+    "category": "yantras-crystals",
+    "subcategory": "bracelets-neck-beads",
+    "bytes": 17488,
+    "sha256": "24de88670b0769bd4514917f228f09295f02b4f670618f8a5b72fa541bf13b93"
+  },
+  "public/products/yc26.webp": {
+    "sku": "yc26",
+    "name": "Multi Fluorite",
+    "category": "yantras-crystals",
+    "subcategory": "bracelets-neck-beads",
+    "bytes": 17312,
+    "sha256": "e4862d7320254829ffae09b6d6fc565e829579cceae2cb93fcf8876f15cc1e03"
+  },
+  "public/products/yc27.webp": {
+    "sku": "yc27",
+    "name": "Pearl",
+    "category": "yantras-crystals",
+    "subcategory": "bracelets-neck-beads",
+    "bytes": 17428,
+    "sha256": "312dfa5055f582c09199986e9d2466707e8ac4ccd68c1bb32ac1366f5b06cd34"
+  },
+  "public/products/yc28.webp": {
+    "sku": "yc28",
+    "name": "Pyrite",
+    "category": "yantras-crystals",
+    "subcategory": "bracelets-neck-beads",
+    "bytes": 18182,
+    "sha256": "8f6c1628394399a892c72f1bd25995e578660c91a4f5361e88e3eeb43b9dbb3b"
+  },
+  "public/products/yc29.webp": {
+    "sku": "yc29",
+    "name": "Red Jasper",
+    "category": "yantras-crystals",
+    "subcategory": "bracelets-neck-beads",
+    "bytes": 16330,
+    "sha256": "8f64cbfb13f5c610d2e75c63bfc92cee38727fe7e5bd99a9a10a9b00a016a8ec"
+  },
+  "public/products/yc30.webp": {
+    "sku": "yc30",
+    "name": "Rose Quartz",
+    "category": "yantras-crystals",
+    "subcategory": "bracelets-neck-beads",
+    "bytes": 16518,
+    "sha256": "4b87ee5fcbd726f7aebe53b228801d8ca07119f09323a44298c456f3b1a028c1"
+  },
+  "public/products/yc31.webp": {
+    "sku": "yc31",
+    "name": "Selenite",
+    "category": "yantras-crystals",
+    "subcategory": "bracelets-neck-beads",
+    "bytes": 17148,
+    "sha256": "3b45873c8ced1cdf4d58573e80c94ef3c028f94ead21209b3f67e4271151d5a8"
+  },
+  "public/products/yc32.webp": {
+    "sku": "yc32",
+    "name": "Sodalite",
+    "category": "yantras-crystals",
+    "subcategory": "bracelets-neck-beads",
+    "bytes": 18156,
+    "sha256": "35b594aa9ff2d81c3b179608a70d9ffcb8c9a5af064b66ee8d7685ed4eb19df2"
+  },
+  "public/products/yc33.webp": {
+    "sku": "yc33",
+    "name": "Sunstone",
+    "category": "yantras-crystals",
+    "subcategory": "bracelets-neck-beads",
+    "bytes": 18202,
+    "sha256": "017dc97d2b28e1a64eb11dab6e43e6cdf932e656dd34088dee46e6f8f109b92b"
+  },
+  "public/products/yc34.webp": {
+    "sku": "yc34",
+    "name": "Tiger Eye",
+    "category": "yantras-crystals",
+    "subcategory": "bracelets-neck-beads",
+    "bytes": 16744,
+    "sha256": "7e9941d180b3088a1fb35400d7f09e899b8f1fe9e36f9199c88cadaf1e2cdb49"
+  },
+  "public/products/yc35.webp": {
+    "sku": "yc35",
+    "name": "Turquoise",
+    "category": "yantras-crystals",
+    "subcategory": "bracelets-neck-beads",
+    "bytes": 18030,
+    "sha256": "58e2d94545e3174986009c35299a6a5ce6be1789b8ef2f09b7b45495f09fd436"
+  },
+  "public/products/yc36.webp": {
+    "sku": "yc36",
+    "name": "Pyrite",
+    "category": "yantras-crystals",
+    "subcategory": "raw-rough-stone",
+    "bytes": 43036,
+    "sha256": "2115b3b75b8b456042023b8d2777a0fd5f20f9d734828075c704ff0e7dd26969"
+  },
+  "public/products/yc37.webp": {
+    "sku": "yc37",
+    "name": "Rose Quartz",
+    "category": "yantras-crystals",
+    "subcategory": "raw-rough-stone",
+    "bytes": 31392,
+    "sha256": "543550327d6f0b22a4d206028a797a24e6771331d21569b8aac1c5b917e6bd57"
+  },
+  "src/app/icon.svg": {
+    "bytes": 492,
+    "sha256": "a796b51264c5376cf3fe8be99f7255fc451905e04babdc9419693a809a62f7ef"
+  }
+}

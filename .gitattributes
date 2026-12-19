@@ -1,0 +1,9 @@
+# Keep original media bytes identical on Windows, macOS and Linux.
+* text=auto
+*.webp binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.svg -text
+assets/original-images.b64 -text -diff
+assets/image-manifest.json text eol=lf
